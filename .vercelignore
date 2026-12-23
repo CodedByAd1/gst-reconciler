@@ -5,5 +5,7 @@ data
 __pycache__
 .claude
 sample
-test_reconcile.py
+test_*.py
+make_invoices.py
+evaluate.py
 .github
