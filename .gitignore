@@ -1,0 +1,7 @@
+__pycache__/
+.venv/
+.vercel
+.claude/
+.env*
+# real invoices and GSTR-2B files go here, never into git or a deploy (see .vercelignore)
+data/

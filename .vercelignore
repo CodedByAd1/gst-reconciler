@@ -1,0 +1,8 @@
+# Vercel does not apply .gitignore: list everything private here too
+data
+.env*
+.venv
+__pycache__
+.claude
+sample
+test_reconcile.py
